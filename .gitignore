@@ -1,5 +1,7 @@
 # Child app repos live alongside this repo on disk but are separate git repos.
 /butters/
+/lamppost/
+/muster/
 /roaming-nova/
 /skittles/
 /taste-the-rainbow/
